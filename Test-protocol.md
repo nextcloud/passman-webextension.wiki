@@ -17,6 +17,7 @@ Here are the steps:
  - [ ] User can add credentials with the password picker
     - [ ] Password visibility can toggled
     - [ ] Password can be generated
+    - [ ] Credential is saved
  - [ ] Password picker shows matching credentials for current site
     - [ ] When user clicks on a credential, the login details are filled in and the password picker is closed
  - [ ] User has an option in the password picker to search for credentials
