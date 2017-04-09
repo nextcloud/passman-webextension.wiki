@@ -3,7 +3,7 @@ Here are the steps:
 
 ## Setting it up
 * Spin up a demo instance at [demo.passman.cc](https://demo.passman.cc)
-* Login to the demo and create a vault (As vault password i always use: `kgkpiieflialjbndjeofmofhleihjncl` (This is the extension id))
+* Login to the demo and create a vault (As test vault password i always use: `kgkpiieflialjbndjeofmofhleihjncl` (This is the extension id))
 * Create a few random credentials for populair sites (Personally i use facebook, twitter and some dutch sites)
 * Install the webextension
   * As server url you need to use the demo url (eg: https://demo.passman.cc:37648)
