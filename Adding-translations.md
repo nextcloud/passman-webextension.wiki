@@ -1,3 +1,2 @@
-Clone the repo.   
-Make a new directory in _locale for the locale you want to use.   
-Copy `messages.json` from the `en` directory to use as template.   
+Sign up at transifex, join the language team you like to translate for.   
+Then go to our project at [transifex](https://www.transifex.com/nextcloud/nextcloud/passman-webextension/), and start translating!
