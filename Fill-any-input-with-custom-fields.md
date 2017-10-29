@@ -3,30 +3,31 @@ Any custom field with a label that begins with a hash (#) is searched for on the
 
 **Example 1:**
 
-URL : https://www.example1.com/
-Somewhere in the page body : ```<input type="text" id="pinCode"/>```
+URL : https://www.example1.com/   
+Somewhere in the page body : ```<input type="text" id="pinCode"/>```   
 
-You would then create a password entry that looks as follows:
-URL : https://www.example1.com/
-Username : Your username (This will be used if Passman detected a username + password)
-Password : Your password (This will be used if Passman detected a username + password)
-Custom Fields :
-Label - #pinCode
-Value - Value to be filled in
-
-Result : Passman will auto fill input element with id pinCode with whatever value you set.
-
-**Example 2:**
-
-URL : https://www.example2.com/
-Somewhere in the page body : ```<input type="text" name="pinCode"/>```
-
-You would then create a password entry that looks as follows:
-URL : https://www.example2.com/
-Username : Your username (This will be used if Passman detected a username + password)
-Password : Your password (This will be used if Passman detected a username + password)
-Custom Fields :
-Label - #pinCode
-Value - Value to be filled in
-
-Result : Passman will auto fill input element with name pinCode with whatever value you set.
+You would then create a password entry that looks as follows:   
+URL : https://www.example1.com/   
+Username : Your username (This will be used if Passman detected a username + password)   
+Password : Your password (This will be used if Passman detected a username + password)   
+Custom Fields :   
+Label - #pinCode   
+Value - Value to be filled in   
+   
+Result : Passman will auto fill input element with id pinCode with whatever value you set.   
+   
+**Example 2:**   
+   
+URL : https://www.example2.com/   
+Somewhere in the page body : ```<input type="text" name="pinCode"/>```   
+   
+You would then create a password entry that looks as follows:   
+URL : https://www.example2.com/     
+Username : Your username (This will be used if Passman detected a username + password)   
+Password : Your password (This will be used if Passman detected a username + password)   
+Custom Fields :  
+Label - #pinCode   
+Value - Value to be filled in   
+   
+Result : Passman will auto fill input element with name pinCode with whatever value you set.   
+ 
