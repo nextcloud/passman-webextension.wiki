@@ -165,7 +165,7 @@ Decryption runs in the background script. Filtering runs in the popup. The work 
 
 ## Development and test builds
 
-Day-to-day setup is in the [README](README.md#development): [Bun](https://bun.sh/), `bun install`, then `bun run dev` or `bun run dev:firefox`. Load the directory WXT prints under `.output/` (`chrome-mv3-dev` for Chromium).
+Day-to-day setup is in the [README](https://github.com/nextcloud/passman-webextension#development): [Bun](https://bun.sh/), `bun install`, then `bun run dev` or `bun run dev:firefox`. Load the directory WXT prints under `.output/` (`chrome-mv3-dev` for Chromium).
 
 To try a CI build before it is on the stores:
 
